@@ -1,0 +1,15 @@
+# Database credentials - NEVER commit real credentials
+php_action/db_connect.php
+
+# Uploaded product images (user-generated content)
+assests/images/stock/
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+.vscode/
+*.swp
+*.swo
+
+# Logs
+*.log
